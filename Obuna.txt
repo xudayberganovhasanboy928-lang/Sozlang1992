@@ -78,3 +78,5 @@ Foydalanuvchi nomi Obloqulov anvarjon  amal qilish muddati tugash vaqti 2027 Yil
 Hudoyberdiyev Bobomurod Amal qilish muddati tugash vaqti 2026 Yil 31 Dekabr
 1f0009938df8c039
 Qosimova Pardaxol Amal qilish muddati Tugash vaqti 2027 yil 13-noyabr
+79564df3e2e8fb9e
+Foydalanuvchi nomi Ozodbek Alijonov  amal qilish muddati tugash vaqti 2027 Yil 20 dekabr
